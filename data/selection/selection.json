@@ -1,0 +1,104 @@
+{
+ "seed": 0,
+ "plan": {
+  "train": {
+   "n": 333,
+   "start": "random"
+  },
+  "val": {
+   "n": 33,
+   "start": "random"
+  },
+  "test": {
+   "n": 67,
+   "start": "min"
+  },
+  "heldout_scaffold": {
+   "n": 67,
+   "start": "min"
+  }
+ },
+ "train_subsets_geometries": [
+  17,
+  33,
+  67,
+  133,
+  333
+ ],
+ "inputs": {
+  "train.extxyz": "1965fe83e9d4eef92bab027094c954f9055bdd40000a9f7ce37e04deee8ddc33",
+  "val.extxyz": "7beed86ea17269da793b51cd1cc331f1843e43dc4dac6c05ff828b334ef33461",
+  "test.extxyz": "6677f03318887e7502c249de71240ade0c41e9ac3e8058269e7e6db7d0f028bd",
+  "heldout_scaffold.extxyz": "8975cd0d4b7a35f9bf898cd43267581be6becb4cbf8e65484db9bc63e6bc1864"
+ },
+ "splits": {
+  "train": {
+   "geometries": 333,
+   "labels": 999,
+   "molecules": 144,
+   "available_geometries": 2736,
+   "sources": {
+    "md": 194,
+    "min": 28,
+    "mmff": 13,
+    "nm": 98
+   },
+   "atoms_min_max": [
+    19,
+    53
+   ]
+  },
+  "val": {
+   "geometries": 33,
+   "labels": 99,
+   "molecules": 18,
+   "available_geometries": 342,
+   "sources": {
+    "md": 19,
+    "min": 2,
+    "mmff": 2,
+    "nm": 10
+   },
+   "atoms_min_max": [
+    21,
+    41
+   ]
+  },
+  "test": {
+   "geometries": 67,
+   "labels": 201,
+   "molecules": 18,
+   "available_geometries": 342,
+   "sources": {
+    "md": 31,
+    "min": 18,
+    "nm": 18
+   },
+   "atoms_min_max": [
+    20,
+    39
+   ]
+  },
+  "heldout_scaffold": {
+   "geometries": 67,
+   "labels": 201,
+   "molecules": 20,
+   "available_geometries": 380,
+   "sources": {
+    "md": 33,
+    "min": 20,
+    "nm": 14
+   },
+   "atoms_min_max": [
+    23,
+    45
+   ]
+  }
+ },
+ "excluded": {
+  "train": [],
+  "val": [],
+  "test": [],
+  "heldout_scaffold": []
+ }
+}
