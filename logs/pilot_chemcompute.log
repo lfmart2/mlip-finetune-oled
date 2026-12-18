@@ -1,0 +1,22 @@
+nohup: ignoring input
+train_102 g7: 19 atoms; coordinates [(4, 2), (11, 0), (9, 0), (5, 2), (0, 2), (14, 2)]
+singlet  max |analytic - FD| 0.03 meV/A, net force 0.00 meV/A, PASS
+cation   max |analytic - FD| 0.13 meV/A, net force 0.00 meV/A, PASS
+triplet  max |analytic - FD| 0.34 meV/A, net force 0.00 meV/A, PASS
+wrote data/dft/fd_check.json
+{"machine": "chemcompute", "host": "4f58cfed8669", "cpu": "AMD EPYC-Milan Processor", "nproc": 32, "pyscf_threads": 4, "OPENBLAS_NUM_THREADS": "1", "pyscf": "2.13.0", "numpy": "2.4.6", "python": "3.12.11"}
+--- train train_102 g7: 19 atoms
+    singlet  E -610.40345011 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 12.9, 'stability': 0.0, 'gradient': 13.9}
+    cation   E -610.05363961 Eh  <S2> 0.783  Newton False  stability []  wall {'scf': 38.9, 'stability': 0.0, 'gradient': 19.9}
+    triplet  E -610.25630938 Eh  <S2> 2.046  Newton False  stability [True]  wall {'scf': 48.9, 'stability': 151.8, 'gradient': 20.5}
+    status ok   total 306.7 s
+--- heldout_scaffold heldout_scaffold_006 g2: 29 atoms
+    singlet  E -968.62796224 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 43.6, 'stability': 0.0, 'gradient': 50.3}
+    cation   E -968.36663212 Eh  <S2> 0.776  Newton False  stability []  wall {'scf': 87.9, 'stability': 0.0, 'gradient': 68.5}
+    triplet  E -968.50286297 Eh  <S2> 2.034  Newton False  stability [True]  wall {'scf': 141.5, 'stability': 503.3, 'gradient': 67.1}
+    status ok   total 962.3 s
+--- train train_032 g19: 53 atoms
+    singlet  E -894.26986415 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 138.9, 'stability': 0.0, 'gradient': 170.9}
+    cation   E -894.02037328 Eh  <S2> 0.797  Newton False  stability []  wall {'scf': 297.8, 'stability': 0.0, 'gradient': 232.5}
+    triplet  E -894.17815554 Eh  <S2> 2.075  Newton False  stability [True]  wall {'scf': 372.0, 'stability': 1705.0, 'gradient': 243.9}
+    status ok   total 3161.0 s
