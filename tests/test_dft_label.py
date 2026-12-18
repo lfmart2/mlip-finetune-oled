@@ -103,3 +103,9 @@ def test_parse_orders_and_pilot_pick():
                 {"train": [5, 9, 2], "val": [4], "test": [7], "heldout_scaffold": [3]}.items()}
     picked = [len(at) for _, at in m.pick_pilot(by_split)]
     assert picked == [2, 5, 9]
+
+
+def test_forces_sum_to_zero_with_grid_response():
+    """Translation invariance: with the grid response the net force vanishes."""
+    rec = d.label_state(*WATER, "singlet")
+    assert np.abs(np.array(rec["forces_eV_per_A"]).sum(axis=0)).max() < 1e-4   # 0.1 meV/A

@@ -125,8 +125,14 @@ def follow_instabilities(mf, max_rounds: int = 3):
 
 def forces_eV_per_A(mf) -> np.ndarray:
     """Forces = minus the analytic energy gradient, converted from Eh/Bohr to eV/A.
-    The gradient includes D3(BJ) (checked by finite differences, scripts/fd_gradient_check.py)."""
-    grad = mf.nuc_grad_method().kernel()
+
+    grid_response=True adds the derivative of the DFT integration grid, which moves with
+    the atoms. Without it the forces miss up to 6 meV/A on some atoms and do not sum to zero
+    (9.5 meV/A net force on train_102 g7); with it they match finite differences to 0.03
+    meV/A (DECISIONS_LOG row 11). The gradient includes D3(BJ)."""
+    g = mf.nuc_grad_method()
+    g.grid_response = True
+    grad = g.kernel()
     return -np.asarray(grad) * HARTREE_TO_EV / BOHR_TO_A
 
 

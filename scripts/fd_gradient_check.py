@@ -10,7 +10,8 @@ Usage (repo root):
     python scripts/fd_gradient_check.py --split train --order 0 --state triplet --threads 4
 
 Pass criterion (DECISIONS_LOG row 11): max |analytic - FD| < 5 meV/A on every checked
-coordinate and every state. A water test on PySCF 2.15.1 gave about 0.4 meV/A.
+coordinate and a net force < 5 meV/A, in every state. With the grid response included,
+train_102 g7 (singlet, PySCF 2.15.1) gave 0.03 meV/A and a net force of 0.0004 meV/A.
 """
 
 import argparse
@@ -79,9 +80,9 @@ def main() -> None:
         worst = max(r["diff_meV_per_A"] for r in rows)
         net = 1000 * float(np.abs(f_an.sum(axis=0)).max())
         report["states"][state] = {"rows": rows, "max_diff_meV_per_A": worst, "net_force_meV_per_A": net,
-                                   "pass": worst < TOL_MEV_A}
+                                   "pass": bool(worst < TOL_MEV_A and net < TOL_MEV_A)}
         print(f"{state:8s} max |analytic - FD| {worst:.2f} meV/A, net force {net:.2f} meV/A, "
-              f"{'PASS' if worst < TOL_MEV_A else 'FAIL'}", flush=True)
+              f"{'PASS' if worst < TOL_MEV_A and net < TOL_MEV_A else 'FAIL'}", flush=True)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(report, indent=1))
     print(f"wrote {args.out}")
