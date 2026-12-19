@@ -171,9 +171,10 @@ def extrapolate_epoch(step_seconds: float, n_trained: int, pilot_atoms: list[int
     }
 
 
-def gate_verdict(epoch_hours: float, peak_gb: float) -> dict:
-    """Pass only if both limits hold (row 4: <= 1 h per 1,000-structure epoch, <= 6 GB)."""
+def gate_verdict(epoch_hours: float, peak_gb: float, limit_gb: float = GATE_GB) -> dict:
+    """Pass only if both limits hold (row 4: <= 1 h per 1,000-structure epoch, <= 6 GB of
+    laptop RAM; row 16 sets the memory limit for the GPU run to the GPU's own memory)."""
     time_ok = bool(epoch_hours <= GATE_HOURS)
-    ram_ok = bool(peak_gb <= GATE_GB)
-    return {"epoch_hours": float(epoch_hours), "peak_gb": float(peak_gb),
+    ram_ok = bool(peak_gb <= limit_gb)
+    return {"epoch_hours": float(epoch_hours), "peak_gb": float(peak_gb), "limit_gb": float(limit_gb),
             "time_ok": time_ok, "ram_ok": ram_ok, "pass": time_ok and ram_ok}

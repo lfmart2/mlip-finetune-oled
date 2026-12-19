@@ -34,20 +34,20 @@ from scipy.spatial.transform import Rotation
 STATES = (("singlet", 0, 1), ("cation", 1, 2), ("triplet", 0, 3))
 
 
-def make_calc(backend: str, model: str):
+def make_calc(backend: str, model: str, device: str = "cpu"):
     if backend == "mace":
         import mace  # noqa: F401  (import mace before e3nn.o3)
         from mace.calculators import MACECalculator, mace_omol
         if Path(model).name.startswith("MACE-omol-0"):
-            return mace_omol(model=model, device="cpu", default_dtype="float64")
-        return MACECalculator(model_paths=model, device="cpu", default_dtype="float64")
+            return mace_omol(model=model, device=device, default_dtype="float64")
+        return MACECalculator(model_paths=model, device=device, default_dtype="float64")
     from fairchem.core import FAIRChemCalculator
     from fairchem.core.calculate import pretrained_mlip
     from fairchem.core.units.mlip_unit import load_predict_unit
     if Path(model).suffix == ".pt":   # fine-tuned: <run_dir>/.../checkpoints/final/inference_ckpt.pt
-        unit = load_predict_unit(model, inference_settings="batch", device="cpu")
+        unit = load_predict_unit(model, inference_settings="batch", device=device)
     else:
-        unit = pretrained_mlip.get_predict_unit(model, inference_settings="batch", device="cpu")
+        unit = pretrained_mlip.get_predict_unit(model, inference_settings="batch", device=device)
     return FAIRChemCalculator(unit, task_name="omol")
 
 
@@ -66,15 +66,16 @@ def main() -> None:
     ap.add_argument("--model", required=True)
     ap.add_argument("--geometry", type=Path, default=Path("data/selection/test.extxyz"))
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     ap.add_argument("--h", type=float, default=None,
                     help="finite-difference step in A (default 1e-3 for mace, run in float64; "
                          "1e-2 for uma, which runs in float32, where 1e-3 is below its energy resolution)")
     args = ap.parse_args()
 
     atoms = read(args.geometry, index=0)
-    calc = make_calc(args.backend, args.model)
+    calc = make_calc(args.backend, args.model, args.device)
     rng = np.random.default_rng(args.seed)
-    rec = {"backend": args.backend, "model": args.model,
+    rec = {"backend": args.backend, "model": args.model, "device": args.device,
            "geometry": f"{args.geometry}#0 {atoms.info.get('mol_id')} g{atoms.info.get('geom_id')}",
            "n_atoms": len(atoms), "checks": {}}
 
@@ -125,6 +126,8 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     tag = (mp.parent.parent.parent.name if mp.name == "inference_ckpt.pt"
            else mp.stem if mp.exists() else args.model)
+    if args.device != "cpu":
+        tag += f"_{args.device}"
     path = out / f"state_check_{args.backend}_{tag}.json"
     path.write_text(json.dumps(rec, indent=2, default=lambda o: o.item()) + "\n")
     for name, c in rec["checks"].items():

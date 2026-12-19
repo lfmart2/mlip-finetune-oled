@@ -36,6 +36,9 @@ def main() -> None:
     ap.add_argument("--time", type=Path, required=True)
     ap.add_argument("--atoms", type=Path, required=True)
     ap.add_argument("--batch_size", type=int, required=True)
+    ap.add_argument("--memory", choices=["ram", "gpu"], default="ram",
+                    help="which peak the memory limit applies to: laptop RAM (row 4) or GPU memory (row 16)")
+    ap.add_argument("--limit_gb", type=float, default=6.0)
     args = ap.parse_args()
 
     if args.tool == "mace":
@@ -58,7 +61,10 @@ def main() -> None:
                  f"at batch {args.batch_size}: not one complete epoch, not summarised")
 
     ext = extrapolate_epoch(float(np.sum(steps)), n_trained, atoms["pilot_atoms"], atoms["full_atoms"])
-    verdict = gate_verdict(ext["epoch_hours_conservative"], timing["peak_tree_rss_gb"])
+    peak = timing["peak_tree_rss_gb"] if args.memory == "ram" else timing.get("peak_gpu_used_gb")
+    if peak is None:
+        sys.exit("no GPU memory record in time.json (run time_command.py with --gpu)")
+    verdict = gate_verdict(ext["epoch_hours_conservative"], peak, args.limit_gb)
     summary = {
         "label": args.label, "tool": args.tool, "batch_size": args.batch_size,
         "n_steps": len(steps),
@@ -69,6 +75,8 @@ def main() -> None:
         "peak_tree_rss_gb": timing["peak_tree_rss_gb"],
         "peak_system_increase_gb": timing["peak_system_increase_gb"],
         "max_single_process_rss_gb": timing["max_single_process_rss_gb"],
+        "peak_gpu_used_gb": timing.get("peak_gpu_used_gb"), "gpu": timing.get("gpu"),
+        "memory_gated": args.memory,
         "gate": verdict,
         "host": timing["host"], "env": timing["env"],
         "stand_in_labels": "Project 1 GFN2-xTB (timing only)",
@@ -77,7 +85,7 @@ def main() -> None:
     out.write_text(json.dumps(summary, indent=2) + "\n")
     print(f"{args.label}: {len(steps)} steps, {summary['seconds_per_structure']:.2f} s per structure, "
           f"epoch of {atoms['full_structures']} structures ~ {ext['epoch_hours_conservative']:.2f} h, "
-          f"peak RAM {timing['peak_tree_rss_gb']:.2f} GB -> gate {'PASS' if verdict['pass'] else 'FAIL'}")
+          f"peak {args.memory.upper()} {peak:.2f} GB (limit {args.limit_gb:g}) -> gate {'PASS' if verdict['pass'] else 'FAIL'}")
     print(f"written {out}")
 
 

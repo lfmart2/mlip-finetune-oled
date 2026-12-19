@@ -10,7 +10,8 @@ Memory is sampled every 0.5 s in two ways:
              just before the start; a cross-check that also sees page cache and other load
 With --timeline, every sample is also written to a CSV (flushed at once, so it survives a
 crash), to see which phase (model loading, training steps, final evaluation, saving) sets
-the peak. With --max-gb, the command is killed as soon as its tree RSS exceeds the limit,
+the peak. With --gpu, GPU memory in use (nvidia-smi, whole GPU 0) is sampled too.
+With --max-gb, the command is killed as soon as its tree RSS exceeds the limit,
 and the JSON says so: a run over the gate then fails cleanly instead of freezing the laptop.
 The kernel's own peak for the largest single process (ru_maxrss) is recorded too.
 Sampling every 0.5 s can miss a peak shorter than that, so the result is a lower bound on
@@ -88,6 +89,26 @@ def vmrss_kb(pid: int) -> int:
     return 0
 
 
+def gpu_used_mb() -> float | None:
+    """Memory in use on GPU 0 in MB from nvidia-smi (whole GPU, CUDA context included),
+    or None if there is no nvidia-smi."""
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=memory.used", "--format=csv,noheader,nounits"],
+                             capture_output=True, text=True, timeout=10)
+        return float(out.stdout.split()[0]) if out.returncode == 0 else None
+    except (OSError, ValueError, IndexError, subprocess.TimeoutExpired):
+        return None
+
+
+def gpu_name() -> str | None:
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader"],
+                             capture_output=True, text=True, timeout=10)
+        return out.stdout.strip().splitlines()[0] if out.returncode == 0 else None
+    except (OSError, IndexError, subprocess.TimeoutExpired):
+        return None
+
+
 def lscpu_model() -> str:
     for line in Path("/proc/cpuinfo").read_text().splitlines():
         if line.startswith("model name"):
@@ -105,6 +126,8 @@ def main() -> None:
     ap.add_argument("--max-gb", type=float, default=None,
                     help="kill the command (and its children) as soon as the tree RSS exceeds this, "
                          "so a run over the gate fails cleanly instead of swapping the machine to a halt")
+    ap.add_argument("--gpu", action="store_true",
+                    help="also sample GPU memory in use (nvidia-smi) and record its peak")
     ap.add_argument("cmd", nargs=argparse.REMAINDER)
     args = ap.parse_args()
     cmd = args.cmd[1:] if args.cmd and args.cmd[0] == "--" else args.cmd
@@ -113,7 +136,7 @@ def main() -> None:
     args.out.parent.mkdir(parents=True, exist_ok=True)
 
     base_used = used_kb()
-    peak = {"tree_rss_kb": 0, "system_used_kb": 0}
+    peak = {"tree_rss_kb": 0, "system_used_kb": 0, "gpu_mb": None}
     start = time.perf_counter()
     started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     proc = subprocess.Popen(cmd)
@@ -123,15 +146,19 @@ def main() -> None:
     if args.timeline is not None:
         args.timeline.parent.mkdir(parents=True, exist_ok=True)
         tl = open(args.timeline, "w", buffering=1)  # line-buffered: each sample reaches the disk
-        tl.write("seconds,tree_rss_gb,system_available_gb\n")
+        tl.write("seconds,tree_rss_gb,system_available_gb" + (",gpu_used_gb" if args.gpu else "") + "\n")
 
     def sample():
         while not stop.is_set():
             pids = tree_pids(proc.pid, children_map())
             rss = sum(vmrss_kb(p) for p in pids)
             avail = read_meminfo_kb(Path("/proc/meminfo").read_text())["MemAvailable"]
+            gpu = gpu_used_mb() if args.gpu else None
+            if gpu is not None:
+                peak["gpu_mb"] = max(peak["gpu_mb"] or 0.0, gpu)
             if tl is not None:
-                tl.write(f"{time.perf_counter() - start:.1f},{rss / 1024**2:.3f},{avail / 1024**2:.3f}\n")
+                extra = (f",{gpu / 1024:.3f}" if gpu is not None else ",") if args.gpu else ""
+                tl.write(f"{time.perf_counter() - start:.1f},{rss / 1024**2:.3f},{avail / 1024**2:.3f}{extra}\n")
                 os.fsync(tl.fileno())
             peak["tree_rss_kb"] = max(peak["tree_rss_kb"], rss)
             if args.max_gb is not None and rss / 1024**2 > args.max_gb and not killed["over_limit"]:
@@ -165,6 +192,8 @@ def main() -> None:
         "peak_system_increase_gb": round(peak["system_used_kb"] / 1024**2, 3),
         "max_single_process_rss_gb": round(
             resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024**2, 3),
+        "peak_gpu_used_gb": None if peak["gpu_mb"] is None else round(peak["gpu_mb"] / 1024, 3),
+        "gpu": gpu_name() if args.gpu else None,
         "sample_interval_s": args.interval,
         "host": {
             "cpu_model": lscpu_model(),
@@ -178,7 +207,8 @@ def main() -> None:
     }
     args.out.write_text(json.dumps(rec, indent=2) + "\n")
     print(json.dumps({k: rec[k] for k in ("returncode", "wall_seconds", "peak_tree_rss_gb",
-                                          "peak_system_increase_gb", "max_single_process_rss_gb")}))
+                                          "peak_system_increase_gb", "max_single_process_rss_gb",
+                                          "peak_gpu_used_gb")}))
     sys.exit(rc)
 
 

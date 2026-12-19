@@ -1,6 +1,7 @@
 """Tests for the fine-tuning speed pilot helpers (mlipft/ft_timing.py, scripts/time_command.py)."""
 
 import json
+import os
 import subprocess
 import sys
 import time
@@ -142,6 +143,7 @@ def test_extrapolate_epoch_and_gate():
         ft.extrapolate_epoch(1.0, n_trained=11, pilot_atoms=[10] * 10, full_atoms=[10] * 100)
     assert ft.gate_verdict(1.0, 6.0)["pass"]          # limits are inclusive
     assert not ft.gate_verdict(1.01, 2.0)["pass"]
+    assert ft.gate_verdict(0.5, 12.0, limit_gb=15.0)["pass"]   # GPU limit (row 16)
     v = ft.gate_verdict(0.5, 6.5)
     assert v["time_ok"] and not v["ram_ok"] and not v["pass"]
 
@@ -189,3 +191,19 @@ def test_time_command_kills_run_over_limit(tmp_path):
     assert rec["killed_over_max_gb"] is True and rec["returncode"] != 0 and r.returncode != 0
     lines = tl.read_text().splitlines()
     assert lines[0] == "seconds,tree_rss_gb,system_available_gb" and len(lines) > 2
+
+
+def test_time_command_samples_gpu_memory_with_fake_nvidia_smi(tmp_path):
+    fake = tmp_path / "bin" / "nvidia-smi"
+    fake.parent.mkdir()
+    fake.write_text("#!/bin/sh\ncase \"$*\" in *name*) echo 'Tesla T4, 15360 MiB';; *) echo 2048;; esac\n")
+    fake.chmod(0o755)
+    env = {**os.environ, "PATH": f"{fake.parent}:{os.environ['PATH']}"}
+    out, tl = tmp_path / "t.json", tmp_path / "mem.csv"
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "time_command.py"), "--out", str(out),
+                    "--interval", "0.1", "--timeline", str(tl), "--gpu", "--",
+                    sys.executable, "-c", "import time; time.sleep(0.5)"], check=True, env=env)
+    rec = json.loads(out.read_text())
+    assert rec["peak_gpu_used_gb"] == pytest.approx(2.0)
+    assert rec["gpu"].startswith("Tesla T4")
+    assert tl.read_text().splitlines()[0].endswith(",gpu_used_gb")
