@@ -126,7 +126,7 @@ def main() -> None:
     tag = (mp.parent.parent.parent.name if mp.name == "inference_ckpt.pt"
            else mp.stem if mp.exists() else args.model)
     path = out / f"state_check_{args.backend}_{tag}.json"
-    path.write_text(json.dumps(rec, indent=2) + "\n")
+    path.write_text(json.dumps(rec, indent=2, default=lambda o: o.item()) + "\n")
     for name, c in rec["checks"].items():
         print(f"{name:26s} {'PASS' if c['pass'] else 'FAIL'}")
     print("gaps (eV): " + ", ".join(f"{k} {v:.3f}" for k, v in gaps.items()))
