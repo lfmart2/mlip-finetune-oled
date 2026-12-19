@@ -1,3 +1,15 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+# run outputs: keep only small records (timings, memory, logs, checks); never models,
+# checkpoints or the stand-in xTB label files
+runs/**
+!runs/**/
+!runs/**/summary.json
+!runs/**/time.json
+!runs/**/mem.csv
+!runs/**/run.log
+!runs/**/uma.log
+!runs/**/state_check_*.json
+!runs/**/results/*_train.txt
+!runs/ft_timing/data/atoms.json
