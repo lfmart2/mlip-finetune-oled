@@ -8,8 +8,10 @@ Memory is sampled every 0.5 s in two ways:
              this is the number compared with the 6 GB gate
   system     MemTotal - MemAvailable of the whole WSL VM (/proc/meminfo), minus its value
              just before the start; a cross-check that also sees page cache and other load
-With --timeline, every sample is also written to a CSV, to see which phase (model
-loading, training steps, final evaluation, saving) sets the peak.
+With --timeline, every sample is also written to a CSV (flushed at once, so it survives a
+crash), to see which phase (model loading, training steps, final evaluation, saving) sets
+the peak. With --max-gb, the command is killed as soon as its tree RSS exceeds the limit,
+and the JSON says so: a run over the gate then fails cleanly instead of freezing the laptop.
 The kernel's own peak for the largest single process (ru_maxrss) is recorded too.
 Sampling every 0.5 s can miss a peak shorter than that, so the result is a lower bound on
 the true peak; the training loop runs for minutes at a steady footprint, so the gap is
@@ -26,6 +28,7 @@ import json
 import os
 import platform
 import resource
+import signal
 import subprocess
 import sys
 import threading
@@ -97,7 +100,11 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--interval", type=float, default=0.5)
     ap.add_argument("--timeline", type=Path, default=None,
-                    help="optional CSV of (seconds since start, tree RSS GB) at every sample")
+                    help="optional CSV of (seconds since start, tree RSS GB, system available GB), "
+                         "written and flushed at every sample so it survives a crash")
+    ap.add_argument("--max-gb", type=float, default=None,
+                    help="kill the command (and its children) as soon as the tree RSS exceeds this, "
+                         "so a run over the gate fails cleanly instead of swapping the machine to a halt")
     ap.add_argument("cmd", nargs=argparse.REMAINDER)
     args = ap.parse_args()
     cmd = args.cmd[1:] if args.cmd and args.cmd[0] == "--" else args.cmd
@@ -111,14 +118,29 @@ def main() -> None:
     started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     proc = subprocess.Popen(cmd)
     stop = threading.Event()
-    timeline = []
+    killed = {"over_limit": False}
+    tl = None
+    if args.timeline is not None:
+        args.timeline.parent.mkdir(parents=True, exist_ok=True)
+        tl = open(args.timeline, "w", buffering=1)  # line-buffered: each sample reaches the disk
+        tl.write("seconds,tree_rss_gb,system_available_gb\n")
 
     def sample():
         while not stop.is_set():
             pids = tree_pids(proc.pid, children_map())
             rss = sum(vmrss_kb(p) for p in pids)
-            timeline.append((time.perf_counter() - start, rss / 1024**2))
+            avail = read_meminfo_kb(Path("/proc/meminfo").read_text())["MemAvailable"]
+            if tl is not None:
+                tl.write(f"{time.perf_counter() - start:.1f},{rss / 1024**2:.3f},{avail / 1024**2:.3f}\n")
+                os.fsync(tl.fileno())
             peak["tree_rss_kb"] = max(peak["tree_rss_kb"], rss)
+            if args.max_gb is not None and rss / 1024**2 > args.max_gb and not killed["over_limit"]:
+                killed["over_limit"] = True
+                for p in reversed(pids):            # children first, then the command itself
+                    try:
+                        os.kill(p, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
             peak["system_used_kb"] = max(peak["system_used_kb"], used_kb() - base_used)
             stop.wait(args.interval)
 
@@ -129,13 +151,14 @@ def main() -> None:
     stop.set()
     t.join()
 
-    if args.timeline is not None:
-        args.timeline.write_text("seconds,tree_rss_gb\n"
-                                 + "".join(f"{t:.1f},{g:.3f}\n" for t, g in timeline))
+    if tl is not None:
+        tl.close()
     mem = read_meminfo_kb(Path("/proc/meminfo").read_text())
     rec = {
         "command": cmd,
         "returncode": rc,
+        "killed_over_max_gb": killed["over_limit"],
+        "max_gb": args.max_gb,
         "started_utc": started_at,
         "wall_seconds": round(wall, 2),
         "peak_tree_rss_gb": round(peak["tree_rss_kb"] / 1024**2, 3),

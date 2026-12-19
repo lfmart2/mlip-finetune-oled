@@ -23,7 +23,7 @@ cd ~/mlip-finetune-oled
 git status                      # should be clean
 tar -xzf $D/step4.tar.gz        # adds 7 files, updates .gitignore (keeps models out of git)
 conda activate mace-cs
-python -m pytest -q tests/test_ft_timing.py          # expect: 12 passed
+python -m pytest -q tests/test_ft_timing.py          # expect: 13 passed
 python $D/insert_row14.py                            # appends row 14 to docs/DECISIONS_LOG.md
 git add .gitignore mlipft/ft_timing.py scripts/make_timing_data.py scripts/time_command.py \
         scripts/summarise_timing.py scripts/check_state_inputs.py tests/test_ft_timing.py \
@@ -51,7 +51,7 @@ python scripts/check_state_inputs.py --backend mace --model ~/.cache/mace/MACE-o
 export OMP_NUM_THREADS=8
 R=runs/ft_timing/omol_f32_b4
 mkdir -p $R && cd $R
-python ../../../scripts/time_command.py --out time.json --timeline mem.csv -- \
+python ../../../scripts/time_command.py --out time.json --timeline mem.csv --max-gb 6.0 -- \
   mace_run_train --name omol_f32_b4 --seed 0 --device cpu --default_dtype float32 \
   --foundation_model ~/.cache/mace/MACE-omol-0-extra-large-1024.model \
   --train_file ../data/mace/train.xyz --valid_file ../data/mace/val.xyz \
@@ -101,7 +101,7 @@ python scripts/check_state_inputs.py --backend uma --model uma-s-1p2p1     # bas
 export OMP_NUM_THREADS=8
 R=runs/ft_timing/uma_s_b4
 mkdir -p $R
-python scripts/time_command.py --out $R/time.json --timeline $R/mem.csv -- \
+python scripts/time_command.py --out $R/time.json --timeline $R/mem.csv --max-gb 6.0 -- \
   fairchem -c runs/ft_timing/uma_data/uma_sm_finetune_template.yaml \
   job.device_type=CPU job.run_dir=$R/fairchem '~job.logger' \
   batch_size=4 epochs=1 runner.train_eval_unit.print_every=1 \

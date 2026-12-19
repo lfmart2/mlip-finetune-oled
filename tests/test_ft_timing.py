@@ -3,6 +3,7 @@
 import json
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -174,3 +175,17 @@ def test_time_command_passes_failure_through(tmp_path):
                         "--", sys.executable, "-c", "raise SystemExit(3)"])
     assert r.returncode == 3
     assert json.loads(out.read_text())["returncode"] == 3
+
+
+def test_time_command_kills_run_over_limit(tmp_path):
+    out, tl = tmp_path / "t.json", tmp_path / "mem.csv"
+    code = "import time; b = bytearray(400 * 1024**2); b[::4096] = b'x' * len(b[::4096]); time.sleep(20)"
+    t0 = time.perf_counter()
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "time_command.py"), "--out", str(out),
+                        "--interval", "0.1", "--timeline", str(tl), "--max-gb", "0.2", "--",
+                        sys.executable, "-c", code])
+    assert time.perf_counter() - t0 < 10          # killed long before the 20 s sleep ends
+    rec = json.loads(out.read_text())
+    assert rec["killed_over_max_gb"] is True and rec["returncode"] != 0 and r.returncode != 0
+    lines = tl.read_text().splitlines()
+    assert lines[0] == "seconds,tree_rss_gb,system_available_gb" and len(lines) > 2
