@@ -1,0 +1,55 @@
+{
+  "backend": "uma",
+  "model": "runs/ft_timing/uma_s_b4_selflabel/fairchem/202612-2000-5234-c7c8/checkpoints/final/inference_ckpt.pt",
+  "device": "cuda",
+  "geometry": "data/selection/test.extxyz#0 test_002 g2",
+  "n_atoms": 38,
+  "checks": {
+    "states_differ": {
+      "gaps_eV": {
+        "cation-singlet": 0.09479900217411341,
+        "triplet-singlet": 0.10176644727107487,
+        "cation-triplet": -0.006967445096961455
+      },
+      "pass": false
+    },
+    "no_stale_cache": {
+      "diff_eV": -8.958886610344052e-08,
+      "pass": true
+    },
+    "energy_force_consistency": {
+      "h_A": 0.01,
+      "coords": [
+        [
+          32,
+          1
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "max_err_meV_per_A": {
+        "singlet": 0.018545135855674744,
+        "cation": 0.0234115868806839,
+        "triplet": 0.03242306411266327
+      },
+      "pass": true
+    },
+    "rotation_invariance": {
+      "dE_eV": 4.479807103052735e-08,
+      "max_dF_eV_per_A": 2.444200380841144e-07,
+      "pass": true
+    }
+  },
+  "energies_eV": {
+    "singlet": -26924.0670012742,
+    "cation": -26923.972202272027,
+    "triplet": -26923.96523482693
+  },
+  "all_pass": false
+}

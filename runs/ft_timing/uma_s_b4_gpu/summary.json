@@ -1,0 +1,48 @@
+{
+  "label": "uma_s_b4_gpu",
+  "tool": "uma",
+  "batch_size": 4,
+  "n_steps": 25,
+  "step_seconds_median": 0.4079883098602295,
+  "step_seconds_first": 45.1977002620697,
+  "pilot_structures": 99,
+  "trained_structures": 99,
+  "pilot_mean_atoms": 28.757575757575758,
+  "full_structures": 999,
+  "full_atoms": 30144,
+  "full_mean_atoms": 30.174174174174173,
+  "pilot_step_seconds": 55.08751916885376,
+  "seconds_per_structure": 0.5564395875641794,
+  "epoch_seconds_per_structure_scaling": 555.8831479766153,
+  "epoch_seconds_per_atom_scaling": 583.2659563842387,
+  "epoch_hours_conservative": 0.1620183212178441,
+  "wall_seconds_whole_run": 136.19,
+  "peak_tree_rss_gb": 12.371,
+  "peak_system_increase_gb": 11.552,
+  "max_single_process_rss_gb": 12.371,
+  "peak_gpu_used_gb": 9.649,
+  "gpu": "Tesla T4, 15360 MiB",
+  "memory_gated": "gpu",
+  "gate": {
+    "epoch_hours": 0.1620183212178441,
+    "peak_gb": 9.649,
+    "limit_gb": 15.0,
+    "time_ok": true,
+    "ram_ok": true,
+    "pass": true
+  },
+  "host": {
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cpus": 4,
+    "mem_total_gb": 31.35,
+    "kernel": "6.18.55+",
+    "python": "3.13.16"
+  },
+  "env": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "CONDA_DEFAULT_ENV": null
+  },
+  "stand_in_labels": "Project 1 GFN2-xTB (timing only)"
+}

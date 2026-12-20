@@ -1,0 +1,54 @@
+{
+  "backend": "mace",
+  "model": "/home/lfmart2/.cache/mace/MACE-omol-0-extra-large-1024.model",
+  "geometry": "data/selection/test.extxyz#0 test_002 g2",
+  "n_atoms": 38,
+  "checks": {
+    "states_differ": {
+      "gaps_eV": {
+        "cation-singlet": 8.175699330458883,
+        "triplet-singlet": 2.450252916893078,
+        "cation-triplet": 5.725446413565805
+      },
+      "pass": true
+    },
+    "no_stale_cache": {
+      "diff_eV": 0.0,
+      "pass": true
+    },
+    "energy_force_consistency": {
+      "h_A": 0.001,
+      "coords": [
+        [
+          32,
+          1
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "max_err_meV_per_A": {
+        "singlet": 0.01809510481043386,
+        "cation": 0.02031236897220845,
+        "triplet": 0.01196287074045621
+      },
+      "pass": true
+    },
+    "rotation_invariance": {
+      "dE_eV": 3.3796823117882013e-08,
+      "max_dF_eV_per_A": 6.456914825037074e-08,
+      "pass": true
+    }
+  },
+  "energies_eV": {
+    "singlet": -26928.4499117025,
+    "cation": -26920.27421237204,
+    "triplet": -26925.999658785608
+  },
+  "all_pass": true
+}

@@ -1,0 +1,55 @@
+{
+  "backend": "uma",
+  "model": "uma-s-1p2p1",
+  "device": "cuda",
+  "geometry": "data/selection/test.extxyz#0 test_002 g2",
+  "n_atoms": 38,
+  "checks": {
+    "states_differ": {
+      "gaps_eV": {
+        "cation-singlet": 8.259686766265077,
+        "triplet-singlet": 3.713646418444114,
+        "cation-triplet": 4.546040347820963
+      },
+      "pass": true
+    },
+    "no_stale_cache": {
+      "diff_eV": 4.3494219426065683e-07,
+      "pass": true
+    },
+    "energy_force_consistency": {
+      "h_A": 0.01,
+      "coords": [
+        [
+          32,
+          1
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "max_err_meV_per_A": {
+        "singlet": 1.8032491207122803,
+        "cation": 1.8226802349090576,
+        "triplet": 1.7799735069274902
+      },
+      "pass": true
+    },
+    "rotation_invariance": {
+      "dE_eV": -8.748829714022577e-07,
+      "max_dF_eV_per_A": 2.1187290019708538e-05,
+      "pass": true
+    }
+  },
+  "energies_eV": {
+    "singlet": -26928.463726104153,
+    "cation": -26920.20403933789,
+    "triplet": -26924.75007968571
+  },
+  "all_pass": true
+}
