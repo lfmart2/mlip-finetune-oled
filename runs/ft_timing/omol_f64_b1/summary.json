@@ -1,0 +1,44 @@
+{
+  "label": "omol_f64_b1",
+  "tool": "mace",
+  "batch_size": 1,
+  "n_steps": 99,
+  "step_seconds_median": 3.0861330032348633,
+  "step_seconds_first": 4.1678667068481445,
+  "pilot_structures": 99,
+  "trained_structures": 99,
+  "pilot_mean_atoms": 28.757575757575758,
+  "full_structures": 999,
+  "full_atoms": 30144,
+  "full_mean_atoms": 30.174174174174173,
+  "pilot_step_seconds": 318.83751916885376,
+  "seconds_per_structure": 3.2205810017055936,
+  "epoch_seconds_per_structure_scaling": 3217.360420703888,
+  "epoch_seconds_per_atom_scaling": 3375.8476212946707,
+  "epoch_hours_conservative": 0.9377354503596308,
+  "wall_seconds_whole_run": 626.09,
+  "peak_tree_rss_gb": 5.17,
+  "peak_system_increase_gb": 5.147,
+  "max_single_process_rss_gb": 5.28,
+  "gate": {
+    "epoch_hours": 0.9377354503596308,
+    "peak_gb": 5.17,
+    "time_ok": true,
+    "ram_ok": true,
+    "pass": true
+  },
+  "host": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "logical_cpus": 12,
+    "mem_total_gb": 7.61,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "python": "3.11.18"
+  },
+  "env": {
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "CONDA_DEFAULT_ENV": "mace-cs"
+  },
+  "stand_in_labels": "Project 1 GFN2-xTB (timing only)"
+}

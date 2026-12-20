@@ -1,0 +1,54 @@
+{
+  "backend": "mace",
+  "model": "runs/ft_timing/omol_f64_b1/omol_f64_b1.model",
+  "geometry": "data/selection/test.extxyz#0 test_002 g2",
+  "n_atoms": 38,
+  "checks": {
+    "states_differ": {
+      "gaps_eV": {
+        "cation-singlet": 7.632786236395077,
+        "triplet-singlet": 2.373922499364653,
+        "cation-triplet": 5.258863737030424
+      },
+      "pass": true
+    },
+    "no_stale_cache": {
+      "diff_eV": 0.0,
+      "pass": true
+    },
+    "energy_force_consistency": {
+      "h_A": 0.001,
+      "coords": [
+        [
+          32,
+          1
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "max_err_meV_per_A": {
+        "singlet": 0.018021833975978563,
+        "cation": 0.020138932786184505,
+        "triplet": 0.016156418803814354
+      },
+      "pass": true
+    },
+    "rotation_invariance": {
+      "dE_eV": 2.195679371652659e-08,
+      "max_dF_eV_per_A": 5.709678918552896e-08,
+      "pass": true
+    }
+  },
+  "energies_eV": {
+    "singlet": -1668.8543114127356,
+    "cation": -1661.2215251763405,
+    "triplet": -1666.480388913371
+  },
+  "all_pass": true
+}

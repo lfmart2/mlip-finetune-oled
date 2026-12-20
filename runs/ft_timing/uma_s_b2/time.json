@@ -1,0 +1,37 @@
+{
+  "command": [
+    "fairchem",
+    "-c",
+    "runs/ft_timing/uma_data/uma_sm_finetune_template.yaml",
+    "job.device_type=CPU",
+    "job.run_dir=runs/ft_timing/uma_s_b2/fairchem",
+    "~job.logger",
+    "batch_size=2",
+    "epochs=1",
+    "runner.train_eval_unit.print_every=1",
+    "evaluate_every_n_steps=100000",
+    "checkpoint_every_n_steps=100000"
+  ],
+  "returncode": -9,
+  "killed_over_max_gb": true,
+  "max_gb": 6.0,
+  "started_utc": "2026-12-19T15:55:42+00:00",
+  "wall_seconds": 103.95,
+  "peak_tree_rss_gb": 6.081,
+  "peak_system_increase_gb": 6.006,
+  "max_single_process_rss_gb": 6.198,
+  "sample_interval_s": 0.5,
+  "host": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "logical_cpus": 12,
+    "mem_total_gb": 7.61,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "python": "3.12.16"
+  },
+  "env": {
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "CONDA_DEFAULT_ENV": "uma"
+  }
+}
