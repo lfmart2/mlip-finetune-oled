@@ -1,0 +1,2 @@
+64 toluenes (960 atoms), MACE-OMOL-0 float32, Kaggle T4, 2026-12-23: no timing, out of memory.
+RuntimeError: CUDA out of memory. Tried to allocate 2.47 GiB. GPU 0 has a total capacity of 14.56 GiB of which 280.81 MiB is free. Including non-PyTorch memory, this process has 14.29 GiB memory in use. Of the allocated memory 12.74 GiB is allocated by PyTorch, and 1.41 GiB is reserved by PyTorch but unallocated.
