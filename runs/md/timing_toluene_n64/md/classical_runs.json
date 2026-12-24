@@ -1,0 +1,29 @@
+[
+  {
+    "utc": "2026-12-24T02:46:38+00:00",
+    "args": {
+      "dir": "runs/md/timing_toluene_n64",
+      "protocol": "relax",
+      "ns": "5.0",
+      "seed": "1",
+      "threads": "None",
+      "dt_fs": "2.0",
+      "scale": "1.0"
+    },
+    "stages": [
+      {
+        "name": "nvt",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.1,
+        "production": false,
+        "wall_s": 443.8,
+        "ns_per_day": 19.5
+      }
+    ],
+    "openmm": "8.6.1",
+    "cpu_count": 12,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2"
+  }
+]
