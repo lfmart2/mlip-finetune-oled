@@ -13,3 +13,17 @@ runs/**
 !runs/**/state_check_*.json
 !runs/**/results/*_train.txt
 !runs/ft_timing/data/atoms.json
+# Step 5 MD: keep inputs' metadata, time series and results; not trajectories, states or system XML
+!runs/md/**/meta.json
+!runs/md/**/classical_runs.json
+!runs/md/**/prod*.csv
+!runs/md/*_classical.json
+!runs/md_timing/*.json
+# the small starting boxes of the MLIP timing are kept, so another machine can time the same boxes
+!runs/md/timing_toluene_n*/topology.pdb
+!runs/md/timing_toluene_n*/system.xml
+!runs/md/timing_toluene_n*/positions.npy
+!runs/md/timing_toluene_n*/md/nvt.state.xml
+!runs/md/toluene_gas/topology.pdb
+!runs/md/toluene_gas/system.xml
+!runs/md/toluene_gas/positions.npy
