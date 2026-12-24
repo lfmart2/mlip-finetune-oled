@@ -1,0 +1,45 @@
+{
+  "states": {
+    "singlet": {
+      "openmm_minus_ase_meV": 0.0,
+      "max_force_diff_meV_A": 1.1102230246251565e-13,
+      "fd_error_meV_A": 0.0026814016377623715,
+      "ok": true
+    },
+    "cation": {
+      "openmm_minus_ase_meV": 9.094947017729282e-10,
+      "max_force_diff_meV_A": 1.1102230246251565e-13,
+      "fd_error_meV_A": 0.015500573775017262,
+      "ok": true
+    },
+    "triplet": {
+      "openmm_minus_ase_meV": 9.094947017729282e-10,
+      "max_force_diff_meV_A": 2.220446049250313e-13,
+      "fd_error_meV_A": 0.011510698841298617,
+      "ok": true
+    }
+  },
+  "gaps": {
+    "ionisation_eV": 8.831267657909848,
+    "triplet_eV": 1.2394229793289924
+  },
+  "all_pass": true,
+  "utc": "2026-12-24T02:14:20+00:00",
+  "model": "MACE-omol-0-extra-large-1024.model",
+  "model_sha256": "9b64b4fd5153ca578c694abc57806d8111050de6ff652e695c9b525bc4d36469",
+  "precision": "double",
+  "device": "cpu",
+  "dt_fs": 1.0,
+  "torch_threads": 6,
+  "cpu_count": 12,
+  "peak_rss_gb": 4.05,
+  "peak_gpu_gb": null,
+  "gpu": null,
+  "versions": {
+    "openmm": "8.6.1",
+    "openmmml": "1.9",
+    "mace-torch": "0.3.17",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6"
+  }
+}

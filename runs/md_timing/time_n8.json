@@ -1,0 +1,38 @@
+{
+  "command": [
+    "python",
+    "scripts/md_mlip_timing.py",
+    "--box",
+    "runs/md/timing_toluene_n8",
+    "--model",
+    "/home/lfmart2/.cache/mace/MACE-omol-0-extra-large-1024.model",
+    "--steps",
+    "20",
+    "--out",
+    "runs/md_timing/n8.json"
+  ],
+  "returncode": 0,
+  "killed_over_max_gb": false,
+  "max_gb": 10.0,
+  "started_utc": "2026-12-24T02:14:21+00:00",
+  "wall_seconds": 149.78,
+  "peak_tree_rss_gb": 4.579,
+  "peak_system_increase_gb": 4.555,
+  "max_single_process_rss_gb": 4.723,
+  "peak_gpu_used_gb": null,
+  "gpu": null,
+  "sample_interval_s": 0.5,
+  "host": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "logical_cpus": 12,
+    "mem_total_gb": 10.7,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "python": "3.11.18"
+  },
+  "env": {
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "CONDA_DEFAULT_ENV": "mace-cs"
+  }
+}

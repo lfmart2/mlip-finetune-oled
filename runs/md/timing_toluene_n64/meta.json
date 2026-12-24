@@ -1,0 +1,26 @@
+{
+  "system": "toluene",
+  "smiles": "Cc1ccccc1",
+  "n_molecules": 64,
+  "atoms_per_molecule": 15,
+  "molar_mass": 92.139,
+  "gas": false,
+  "edge_nm": 2.2479595383335296,
+  "pack_density": 0.862,
+  "seed": 1,
+  "force_field": "openff-2.3.0.offxml",
+  "cutoff_nm": "force field (0.9)",
+  "constraints": 512,
+  "versions": {
+    "openmm": "8.6.1",
+    "openff-toolkit": "0.19.1",
+    "openff-interchange": "0.5.5",
+    "openff-nagl": "0.6.1",
+    "openff-nagl-models": "2026.9.0",
+    "openff-forcefields": "2026.11.0",
+    "packmol": "100.4.0",
+    "numpy": "2.5.5"
+  },
+  "system_xml_sha256": "c6f3ef08692487876e4f7505ea7e0266fce109efe07b1f0ef33bfbd39e732303",
+  "n_atoms": 960
+}
