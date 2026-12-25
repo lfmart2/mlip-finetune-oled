@@ -1,0 +1,109 @@
+[
+  {
+    "utc": "2026-12-24T22:18:28+00:00",
+    "args": {
+      "dir": "runs/md/toluene_n100_s2",
+      "protocol": "liquid",
+      "ns": "5.0",
+      "seed": "2",
+      "threads": "2",
+      "dt_fs": "2.0",
+      "scale": "1.0"
+    },
+    "stages": [
+      {
+        "name": "prod001",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3430.3,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod002",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3450.4,
+        "ns_per_day": 12.5
+      },
+      {
+        "name": "prod003",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3426.1,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod004",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3418.9,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod005",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3438.4,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod006",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3431.8,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod007",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3425.6,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod008",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3433.2,
+        "ns_per_day": 12.6
+      },
+      {
+        "name": "prod009",
+        "npt": true,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 3426.2,
+        "ns_per_day": 12.6
+      }
+    ],
+    "openmm": "8.6.1",
+    "cpu_count": 12,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2"
+  }
+]

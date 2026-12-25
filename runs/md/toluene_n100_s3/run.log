@@ -1,0 +1,15 @@
+nvt: 0.1 ns in 610 s (14.2 ns/day)
+npt_eq: 0.5 ns in 3432 s (12.6 ns/day)
+prod000: 0.5 ns in 3424 s (12.6 ns/day)
+nvt: already finished, skipped
+npt_eq: already finished, skipped
+prod000: already finished, skipped
+prod001: 0.5 ns in 3427 s (12.6 ns/day)
+prod002: 0.5 ns in 3438 s (12.6 ns/day)
+prod003: 0.5 ns in 3421 s (12.6 ns/day)
+prod004: 0.5 ns in 3420 s (12.6 ns/day)
+prod005: 0.5 ns in 3455 s (12.5 ns/day)
+prod006: 0.5 ns in 3438 s (12.6 ns/day)
+prod007: 0.5 ns in 3425 s (12.6 ns/day)
+prod008: 0.5 ns in 3425 s (12.6 ns/day)
+prod009: 0.5 ns in 3412 s (12.7 ns/day)

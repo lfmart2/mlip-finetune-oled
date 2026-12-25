@@ -1,0 +1,419 @@
+[
+  {
+    "utc": "2026-12-24T03:27:19+00:00",
+    "args": {
+      "dir": "runs/md/toluene_gas",
+      "protocol": "gas",
+      "ns": "20.0",
+      "seed": "1",
+      "threads": "None",
+      "dt_fs": "2.0",
+      "scale": "1.0"
+    },
+    "stages": [
+      {
+        "name": "prod000",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20314.2
+      },
+      {
+        "name": "prod001",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20172.6
+      },
+      {
+        "name": "prod002",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20513.0
+      },
+      {
+        "name": "prod003",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20096.7
+      },
+      {
+        "name": "prod004",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20665.0
+      },
+      {
+        "name": "prod005",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20262.6
+      },
+      {
+        "name": "prod006",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20664.6
+      },
+      {
+        "name": "prod007",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20543.1
+      },
+      {
+        "name": "prod008",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20648.6
+      },
+      {
+        "name": "prod009",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20423.7
+      },
+      {
+        "name": "prod010",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20549.4
+      },
+      {
+        "name": "prod011",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20692.5
+      },
+      {
+        "name": "prod012",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20651.5
+      },
+      {
+        "name": "prod013",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20424.3
+      },
+      {
+        "name": "prod014",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20647.2
+      },
+      {
+        "name": "prod015",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20278.2
+      },
+      {
+        "name": "prod016",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20586.0
+      },
+      {
+        "name": "prod017",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20327.8
+      },
+      {
+        "name": "prod018",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20607.4
+      },
+      {
+        "name": "prod019",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20574.4
+      },
+      {
+        "name": "prod020",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20577.1
+      },
+      {
+        "name": "prod021",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20338.3
+      },
+      {
+        "name": "prod022",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20595.8
+      },
+      {
+        "name": "prod023",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20538.5
+      },
+      {
+        "name": "prod024",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20365.4
+      },
+      {
+        "name": "prod025",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20234.6
+      },
+      {
+        "name": "prod026",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20378.7
+      },
+      {
+        "name": "prod027",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20440.9
+      },
+      {
+        "name": "prod028",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20467.6
+      },
+      {
+        "name": "prod029",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20229.4
+      },
+      {
+        "name": "prod030",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20415.3
+      },
+      {
+        "name": "prod031",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20552.4
+      },
+      {
+        "name": "prod032",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20602.6
+      },
+      {
+        "name": "prod033",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20426.2
+      },
+      {
+        "name": "prod034",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.2,
+        "ns_per_day": 19514.7
+      },
+      {
+        "name": "prod035",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.1,
+        "ns_per_day": 20276.2
+      },
+      {
+        "name": "prod036",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.2,
+        "ns_per_day": 20060.7
+      },
+      {
+        "name": "prod037",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.2,
+        "ns_per_day": 20074.4
+      },
+      {
+        "name": "prod038",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.2,
+        "ns_per_day": 19978.6
+      },
+      {
+        "name": "prod039",
+        "npt": false,
+        "t_start": 298.15,
+        "t_end": 298.15,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 2.2,
+        "ns_per_day": 19834.3
+      }
+    ],
+    "openmm": "8.6.1",
+    "cpu_count": 12,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2"
+  }
+]
