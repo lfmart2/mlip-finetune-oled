@@ -27,3 +27,8 @@ runs/**
 !runs/md/toluene_gas/topology.pdb
 !runs/md/toluene_gas/system.xml
 !runs/md/toluene_gas/positions.npy
+# Step 6 training: settings, logs, results and scores; never weights or resume files
+!runs/ft/*/config.json
+!runs/ft/*/log.jsonl
+!runs/ft/*/result.json
+!runs/ft/*/eval_*.json
