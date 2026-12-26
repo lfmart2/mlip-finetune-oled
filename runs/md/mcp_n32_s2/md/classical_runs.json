@@ -1,0 +1,149 @@
+[
+  {
+    "utc": "2026-12-25T23:25:57+00:00",
+    "args": {
+      "dir": "runs/md/mcp_n32_s2",
+      "protocol": "host",
+      "ns": "5.0",
+      "seed": "2",
+      "threads": "2",
+      "dt_fs": "2.0",
+      "scale": "1.0"
+    },
+    "stages": [
+      {
+        "name": "nvt",
+        "npt": false,
+        "t_start": 600.0,
+        "t_end": 600.0,
+        "ns": 0.1,
+        "production": false,
+        "wall_s": 662.6,
+        "ns_per_day": 13.0
+      },
+      {
+        "name": "compress",
+        "npt": true,
+        "t_start": 600.0,
+        "t_end": 600.0,
+        "ns": 2.0,
+        "production": false,
+        "wall_s": 16441.0,
+        "ns_per_day": 10.5
+      },
+      {
+        "name": "cool",
+        "npt": true,
+        "t_start": 600.0,
+        "t_end": 300.0,
+        "ns": 3.0,
+        "production": false,
+        "wall_s": 24852.4,
+        "ns_per_day": 10.4
+      },
+      {
+        "name": "prod000",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4177.6,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod001",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4175.1,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod002",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4190.9,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod003",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4192.0,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod004",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4189.1,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod005",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4192.4,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod006",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4177.1,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod007",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4184.0,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod008",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4179.2,
+        "ns_per_day": 10.3
+      },
+      {
+        "name": "prod009",
+        "npt": true,
+        "t_start": 300.0,
+        "t_end": 300.0,
+        "ns": 0.5,
+        "production": true,
+        "wall_s": 4121.7,
+        "ns_per_day": 10.5
+      }
+    ],
+    "openmm": "8.6.1",
+    "cpu_count": 12,
+    "kernel": "6.18.58.1-microsoft-standard-WSL2"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "system": "mcp",
+  "smiles": "c1cc(cc(c1)n1c2ccccc2c2ccccc12)n1c2ccccc2c2ccccc12",
+  "n_molecules": 32,
+  "atoms_per_molecule": 52,
+  "molar_mass": 408.4958,
+  "gas": false,
+  "edge_nm": 3.3073371308532438,
+  "pack_density": 0.6,
+  "seed": 2,
+  "force_field": "openff-2.3.0.offxml",
+  "cutoff_nm": "force field (0.9)",
+  "constraints": 640,
+  "versions": {
+    "openmm": "8.6.1",
+    "openff-toolkit": "0.19.1",
+    "openff-interchange": "0.5.5",
+    "openff-nagl": "0.6.1",
+    "openff-nagl-models": "2026.9.0",
+    "openff-forcefields": "2026.11.0",
+    "packmol": "100.4.0",
+    "numpy": "2.5.5"
+  },
+  "system_xml_sha256": "c2c77f3fdd5e747ec9092face6a6b5674ae342a060427f871ccd563fdd8efc30",
+  "n_atoms": 1664
+}
