@@ -1,0 +1,423 @@
+nohup: ignoring input
+{"machine": "aws-m7i-flex.large", "host": "ip-172-31-44-56", "cpu": "Intel(R) Xeon(R) Platinum 8488C", "nproc": 2, "pyscf_threads": 2, "OPENBLAS_NUM_THREADS": "1", "pyscf": "2.13.0", "numpy": "2.4.6", "python": "3.11.18"}
+--- train train_102 g7: 19 atoms
+    singlet  E -610.40345011 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 60.5, 'stability': 0.0, 'gradient': 37.6}
+    cation   E -610.05363961 Eh  <S2> 0.783  Newton False  stability []  wall {'scf': 208.6, 'stability': 0.0, 'gradient': 59.7}
+    triplet  E -610.25630938 Eh  <S2> 2.046  Newton False  stability [True]  wall {'scf': 253.6, 'stability': 1003.4, 'gradient': 61.1}
+    status ok   total 1684.7 s
+{"machine": "aws-m7i-flex.large", "host": "ip-172-31-44-56", "cpu": "Intel(R) Xeon(R) Platinum 8488C", "nproc": 2, "pyscf_threads": 2, "OPENBLAS_NUM_THREADS": "1", "pyscf": "2.13.0", "numpy": "2.4.6", "python": "3.11.18"}
+--- train train_111 g13: 21 atoms
+    singlet  E -578.33478748 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 69.9, 'stability': 0.0, 'gradient': 43.6}
+    cation   E -578.02564362 Eh  <S2> 0.781  Newton False  stability []  wall {'scf': 194.7, 'stability': 0.0, 'gradient': 68.7}
+    triplet  E -578.19692849 Eh  <S2> 2.078  Newton False  stability [True]  wall {'scf': 283.9, 'stability': 996.5, 'gradient': 68.9}
+    status ok   total 1726.2 s
+--- train train_028 g19: 22 atoms
+    singlet  E -550.51493977 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 79.6, 'stability': 0.0, 'gradient': 46.9}
+    cation   E -550.19344999 Eh  <S2> 0.822  Newton False  stability []  wall {'scf': 292.5, 'stability': 0.0, 'gradient': 73.7}
+    triplet  E -550.40937491 Eh  <S2> 2.087  Newton False  stability [True]  wall {'scf': 331.6, 'stability': 1081.9, 'gradient': 74.6}
+    status ok   total 1980.8 s
+--- train train_090 g12: 34 atoms
+    singlet  E -674.49425671 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 204.9, 'stability': 0.0, 'gradient': 131.4}
+    cation   E -674.21917543 Eh  <S2> 0.788  Newton False  stability [True]  wall {'scf': 656.2, 'stability': 3485.6, 'gradient': 212.4}
+    triplet  E -674.35226062 Eh  <S2> 2.063  Newton True  stability [True]  wall {'scf': 4223.0, 'stability': 3284.1, 'gradient': 310.0}
+    status ok   total 12507.5 s
+--- train train_099 g7: 26 atoms
+    singlet  E -573.82518201 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 100.9, 'stability': 0.0, 'gradient': 65.9}
+    cation   E -573.51587025 Eh  <S2> 0.813  Newton False  stability []  wall {'scf': 312.3, 'stability': 0.0, 'gradient': 105.4}
+    triplet  E -573.69332022 Eh  <S2> 2.053  Newton True  stability [True]  wall {'scf': 1895.6, 'stability': 1230.1, 'gradient': 150.8}
+    status ok   total 3861.1 s
+--- train train_066 g19: 29 atoms
+    singlet  E -993.95828741 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 159.2, 'stability': 0.0, 'gradient': 102.2}
+    cation   E -993.70974068 Eh  <S2> 0.787  Newton False  stability []  wall {'scf': 468.4, 'stability': 0.0, 'gradient': 171.2}
+    triplet  E -993.85675399 Eh  <S2> 2.087  Newton False  stability [True]  wall {'scf': 472.2, 'stability': 3026.7, 'gradient': 169.9}
+    status ok   total 4569.9 s
+--- train train_087 g19: 30 atoms
+    singlet  E -651.18914344 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 163.6, 'stability': 0.0, 'gradient': 99.2}
+    cation   E -650.96405253 Eh  <S2> 0.776  Newton False  stability []  wall {'scf': 433.3, 'stability': 0.0, 'gradient': 160.2}
+    triplet  E -651.10331548 Eh  <S2> 2.075  Newton False  stability [True]  wall {'scf': 451.1, 'stability': 2305.9, 'gradient': 158.6}
+    status ok   total 3771.8 s
+--- train train_018 g10: 29 atoms
+    singlet  E -724.91865989 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 172.0, 'stability': 0.0, 'gradient': 102.3}
+    cation   E -724.63106346 Eh  <S2> 0.778  Newton False  stability [True]  wall {'scf': 493.4, 'stability': 3254.0, 'gradient': 169.4}
+    triplet  E -724.77609754 Eh  <S2> 2.046  Newton False  stability [False, True]  wall {'scf': 660.2, 'stability': 6356.9, 'gradient': 243.9}
+    status ok   total 11452.1 s
+--- train train_037 g10: 25 atoms
+    singlet  E -593.60323669 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 103.9, 'stability': 0.0, 'gradient': 60.2}
+    cation   E -593.32120926 Eh  <S2> 0.803  Newton False  stability []  wall {'scf': 256.0, 'stability': 0.0, 'gradient': 98.6}
+    triplet  E -593.48950729 Eh  <S2> 2.072  Newton False  stability [True]  wall {'scf': 335.6, 'stability': 1394.1, 'gradient': 99.9}
+    status ok   total 2348.2 s
+--- train train_022 g7: 29 atoms
+    singlet  E -613.09577865 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 131.0, 'stability': 0.0, 'gradient': 84.6}
+    cation   E -612.83616854 Eh  <S2> 0.787  Newton False  stability []  wall {'scf': 349.7, 'stability': 0.0, 'gradient': 135.9}
+    triplet  E -612.98116901 Eh  <S2> 2.028  Newton False  stability [True]  wall {'scf': 364.3, 'stability': 2150.0, 'gradient': 139.3}
+    status ok   total 3354.7 s
+--- train train_003 g12: 24 atoms
+    singlet  E -899.36142558 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 105.3, 'stability': 0.0, 'gradient': 62.0}
+    cation   E -899.07628791 Eh  <S2> 0.792  Newton False  stability [True]  wall {'scf': 231.5, 'stability': 1451.4, 'gradient': 100.0}
+    triplet  E -899.23032287 Eh  <S2> 2.070  Newton True  stability [True]  wall {'scf': 2680.8, 'stability': 1491.2, 'gradient': 147.3}
+    status ok   total 6269.6 s
+--- train train_132 g10: 35 atoms
+    singlet  E -658.30278554 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 207.1, 'stability': 0.0, 'gradient': 136.9}
+    cation   E -658.04187840 Eh  <S2> 0.798  Newton False  stability []  wall {'scf': 530.6, 'stability': 0.0, 'gradient': 226.2}
+    triplet  E -658.19183266 Eh  <S2> 2.078  Newton False  stability [True]  wall {'scf': 800.6, 'stability': 3399.2, 'gradient': 227.7}
+    status ok   total 5528.3 s
+--- train train_016 g6: 25 atoms
+    singlet  E -809.00608923 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 136.9, 'stability': 0.0, 'gradient': 83.6}
+    cation   E -808.70444410 Eh  <S2> 0.771  Newton False  stability []  wall {'scf': 397.6, 'stability': 0.0, 'gradient': 139.6}
+    triplet  E -808.85454178 Eh  <S2> 2.063  Newton False  stability [False, True]  wall {'scf': 658.3, 'stability': 4144.3, 'gradient': 198.0}
+    status ok   total 5758.3 s
+--- train train_047 g18: 46 atoms
+    singlet  E -831.67338098 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 444.9, 'stability': 0.0, 'gradient': 307.0}
+    cation   E -831.41897286 Eh  <S2> 0.815  Newton False  stability []  wall {'scf': 1270.7, 'stability': 0.0, 'gradient': 502.5}
+    triplet  E -831.57727351 Eh  <S2> 2.055  Newton False  stability [True]  wall {'scf': 1365.2, 'stability': 8156.8, 'gradient': 507.2}
+    status ok   total 12554.3 s
+--- train train_105 g15: 19 atoms
+    singlet  E -511.16525577 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 57.3, 'stability': 0.0, 'gradient': 32.5}
+    cation   E -510.84200981 Eh  <S2> 0.767  Newton False  stability []  wall {'scf': 178.6, 'stability': 0.0, 'gradient': 50.2}
+    triplet  E -511.07330298 Eh  <S2> 2.054  Newton False  stability [True]  wall {'scf': 191.8, 'stability': 706.1, 'gradient': 52.4}
+    status ok   total 1269.1 s
+--- train train_043 g16: 33 atoms
+    singlet  E -636.31923656 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 173.9, 'stability': 0.0, 'gradient': 112.9}
+    cation   E -636.03317306 Eh  <S2> 0.826  Newton False  stability []  wall {'scf': 424.8, 'stability': 0.0, 'gradient': 185.4}
+    triplet  E -636.22339068 Eh  <S2> 2.092  Newton False  stability [True]  wall {'scf': 686.7, 'stability': 2713.6, 'gradient': 192.2}
+    status ok   total 4489.6 s
+--- train train_044 g15: 31 atoms
+    singlet  E -768.08220043 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 215.3, 'stability': 0.0, 'gradient': 135.0}
+    cation   E -767.81126035 Eh  <S2> 0.817  Newton False  stability [True]  wall {'scf': 515.7, 'stability': 3719.9, 'gradient': 225.1}
+    triplet  E -767.99599836 Eh  <S2> 2.079  Newton False  stability [True]  wall {'scf': 615.9, 'stability': 3381.7, 'gradient': 226.6}
+    status ok   total 9035.3 s
+--- train train_008 g13: 25 atoms
+    singlet  E -589.80075791 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 102.8, 'stability': 0.0, 'gradient': 62.0}
+    cation   E -589.48079638 Eh  <S2> 0.760  Newton False  stability []  wall {'scf': 437.2, 'stability': 0.0, 'gradient': 96.8}
+    triplet  E -589.67786431 Eh  <S2> 2.050  Newton False  stability [True]  wall {'scf': 468.1, 'stability': 1193.2, 'gradient': 99.6}
+    status ok   total 2459.8 s
+--- train train_085 g18: 37 atoms
+    singlet  E -767.86171437 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 275.1, 'stability': 0.0, 'gradient': 180.5}
+    cation   E -767.57209444 Eh  <S2> 0.813  Newton False  stability []  wall {'scf': 996.9, 'stability': 0.0, 'gradient': 299.2}
+    triplet  E -767.73936566 Eh  <S2> 2.049  Newton False  stability [False, True]  wall {'scf': 1375.9, 'stability': 9598.0, 'gradient': 419.4}
+    status ok   total 13145.1 s
+--- train train_064 g13: 25 atoms
+    singlet  E -709.84343272 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 122.1, 'stability': 0.0, 'gradient': 73.5}
+    cation   E -709.54984990 Eh  <S2> 0.779  Newton False  stability [True]  wall {'scf': 340.5, 'stability': 1910.3, 'gradient': 124.5}
+    triplet  E -709.69691443 Eh  <S2> 2.042  Newton False  stability [False, True]  wall {'scf': 652.3, 'stability': 3421.0, 'gradient': 177.4}
+    status ok   total 6821.5 s
+--- train train_077 g16: 25 atoms
+    singlet  E -651.57290346 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 108.6, 'stability': 0.0, 'gradient': 70.1}
+    cation   E -651.28179712 Eh  <S2> 0.799  Newton False  stability []  wall {'scf': 357.5, 'stability': 0.0, 'gradient': 111.9}
+    triplet  E -651.45160682 Eh  <S2> 2.073  Newton True  stability [True]  wall {'scf': 842.7, 'stability': 1605.1, 'gradient': 162.0}
+    status ok   total 3257.9 s
+--- train train_110 g7: 29 atoms
+    singlet  E -671.03741836 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 144.7, 'stability': 0.0, 'gradient': 93.1}
+    cation   E -670.78328200 Eh  <S2> 0.796  Newton False  stability []  wall {'scf': 381.3, 'stability': 0.0, 'gradient': 149.7}
+    triplet  E -670.91266060 Eh  <S2> 2.067  Newton False  stability [True]  wall {'scf': 493.0, 'stability': 2280.2, 'gradient': 155.0}
+    status ok   total 3696.9 s
+--- train train_082 g19: 34 atoms
+    singlet  E -674.48360655 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 193.6, 'stability': 0.0, 'gradient': 134.8}
+    cation   E -674.21509428 Eh  <S2> 0.804  Newton False  stability []  wall {'scf': 669.2, 'stability': 0.0, 'gradient': 215.4}
+    triplet  E -674.36096799 Eh  <S2> 2.061  Newton False  stability [True]  wall {'scf': 882.9, 'stability': 3167.1, 'gradient': 215.5}
+    status ok   total 5478.5 s
+--- train train_113 g7: 32 atoms
+    singlet  E -748.28431810 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 201.6, 'stability': 0.0, 'gradient': 142.2}
+    cation   E -748.00676777 Eh  <S2> 0.795  Newton False  stability []  wall {'scf': 652.3, 'stability': 0.0, 'gradient': 232.1}
+    triplet  E -748.15407669 Eh  <S2> 2.018  Newton False  stability [True]  wall {'scf': 814.0, 'stability': 3749.0, 'gradient': 233.4}
+    status ok   total 6024.7 s
+--- train train_030 g11: 22 atoms
+    singlet  E -517.27695213 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 71.6, 'stability': 0.0, 'gradient': 44.4}
+    cation   E -517.00500956 Eh  <S2> 0.813  Newton False  stability [True]  wall {'scf': 210.9, 'stability': 880.5, 'gradient': 69.0}
+    triplet  E -517.15004295 Eh  <S2> 2.021  Newton False  stability [False, True]  wall {'scf': 356.5, 'stability': 2193.4, 'gradient': 105.7}
+    status ok   total 3932.0 s
+--- train train_134 g7: 28 atoms
+    singlet  E -649.96533093 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 144.9, 'stability': 0.0, 'gradient': 90.5}
+    cation   E -649.67764754 Eh  <S2> 0.781  Newton False  stability []  wall {'scf': 382.3, 'stability': 0.0, 'gradient': 144.3}
+    triplet  E -649.81910598 Eh  <S2> 2.062  Newton False  stability [False, True]  wall {'scf': 856.7, 'stability': 4108.5, 'gradient': 201.1}
+    status ok   total 5928.6 s
+--- train train_129 g12: 27 atoms
+    singlet  E -557.74249797 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 109.6, 'stability': 0.0, 'gradient': 70.3}
+    cation   E -557.49124595 Eh  <S2> 0.806  Newton False  stability []  wall {'scf': 289.2, 'stability': 0.0, 'gradient': 108.2}
+    triplet  E -557.62799878 Eh  <S2> 2.040  Newton False  stability [False, True]  wall {'scf': 338.8, 'stability': 3553.1, 'gradient': 157.0}
+    status ok   total 4626.2 s
+--- train train_029 g13: 31 atoms
+    singlet  E -764.27366072 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 214.8, 'stability': 0.0, 'gradient': 134.8}
+    cation   E -764.00786366 Eh  <S2> 0.808  Newton False  stability []  wall {'scf': 609.1, 'stability': 0.0, 'gradient': 224.8}
+    triplet  E -764.12841711 Eh  <S2> 2.039  Newton False  stability [True]  wall {'scf': 907.5, 'stability': 3621.3, 'gradient': 225.6}
+    status ok   total 5937.9 s
+--- train train_137 g10: 27 atoms
+    singlet  E -1210.73995733 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 215.3, 'stability': 0.0, 'gradient': 139.0}
+    cation   E -1210.41130891 Eh  <S2> 0.788  Newton False  stability []  wall {'scf': 673.3, 'stability': 0.0, 'gradient': 239.0}
+    triplet  E -1210.60359946 Eh  <S2> 2.091  Newton False  stability [True]  wall {'scf': 822.0, 'stability': 3291.4, 'gradient': 243.2}
+    status ok   total 5623.3 s
+--- train train_001 g10: 28 atoms
+    singlet  E -628.73611320 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 133.3, 'stability': 0.0, 'gradient': 80.7}
+    cation   E -628.44444106 Eh  <S2> 0.955  Newton False  stability []  wall {'scf': 725.7, 'stability': 0.0, 'gradient': 130.3}
+    triplet  E -628.70303292 Eh  <S2> 2.250  Newton False  stability [True]  wall {'scf': 432.3, 'stability': 2051.3, 'gradient': 130.8}
+    status ok   total 3684.4 s
+--- train train_067 g6: 30 atoms
+    singlet  E -726.17214540 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 168.3, 'stability': 0.0, 'gradient': 118.2}
+    cation   E -725.87039600 Eh  <S2> 0.795  Newton False  stability []  wall {'scf': 567.1, 'stability': 0.0, 'gradient': 195.0}
+    triplet  E -726.03400742 Eh  <S2> 2.089  Newton True  stability [True]  wall {'scf': 2483.4, 'stability': 2911.0, 'gradient': 272.8}
+    status ok   total 6715.8 s
+--- train train_002 g15: 23 atoms
+    singlet  E -721.48468067 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 127.3, 'stability': 0.0, 'gradient': 75.0}
+    cation   E -721.15997510 Eh  <S2> 0.825  Newton False  stability []  wall {'scf': 364.6, 'stability': 0.0, 'gradient': 121.4}
+    triplet  E -721.38419897 Eh  <S2> 2.138  Newton False  stability [True]  wall {'scf': 412.5, 'stability': 1643.9, 'gradient': 122.6}
+    status ok   total 2867.4 s
+--- train train_104 g19: 20 atoms
+    singlet  E -495.16337263 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 55.0, 'stability': 0.0, 'gradient': 35.8}
+    cation   E -494.85571009 Eh  <S2> 0.766  Newton False  stability []  wall {'scf': 242.3, 'stability': 0.0, 'gradient': 55.5}
+    triplet  E -495.05501703 Eh  <S2> 2.035  Newton False  stability [True]  wall {'scf': 268.7, 'stability': 737.8, 'gradient': 54.4}
+    status ok   total 1449.4 s
+--- train train_012 g15: 21 atoms
+    singlet  E -537.07214540 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 71.2, 'stability': 0.0, 'gradient': 41.2}
+    cation   E -536.79712097 Eh  <S2> 0.812  Newton False  stability []  wall {'scf': 172.2, 'stability': 0.0, 'gradient': 66.3}
+    triplet  E -536.98091790 Eh  <S2> 2.062  Newton False  stability [True]  wall {'scf': 196.8, 'stability': 948.8, 'gradient': 67.5}
+    status ok   total 1564.1 s
+--- train train_125 g7: 25 atoms
+    singlet  E -974.51136458 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 117.3, 'stability': 0.0, 'gradient': 76.0}
+    cation   E -974.22667628 Eh  <S2> 0.786  Newton False  stability []  wall {'scf': 328.5, 'stability': 0.0, 'gradient': 117.4}
+    triplet  E -974.37385404 Eh  <S2> 2.073  Newton False  stability [True]  wall {'scf': 510.6, 'stability': 1671.5, 'gradient': 121.3}
+    status ok   total 2942.7 s
+--- train train_112 g13: 31 atoms
+    singlet  E -710.12013090 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 172.2, 'stability': 0.0, 'gradient': 120.6}
+    cation   E -709.82301688 Eh  <S2> 0.804  Newton False  stability []  wall {'scf': 589.9, 'stability': 0.0, 'gradient': 202.3}
+    triplet  E -709.98663314 Eh  <S2> 2.087  Newton False  stability [False, True]  wall {'scf': 962.6, 'stability': 7396.2, 'gradient': 280.1}
+    status ok   total 9723.8 s
+--- train train_011 g13: 31 atoms
+    singlet  E -710.13151609 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 189.2, 'stability': 0.0, 'gradient': 121.3}
+    cation   E -709.85168732 Eh  <S2> 0.815  Newton False  stability []  wall {'scf': 520.4, 'stability': 0.0, 'gradient': 199.9}
+    triplet  E -710.01809460 Eh  <S2> 2.089  Newton False  stability [True]  wall {'scf': 770.6, 'stability': 3432.1, 'gradient': 205.6}
+    status ok   total 5439.1 s
+--- train train_051 g13: 24 atoms
+    singlet  E -1196.85867546 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 130.2, 'stability': 0.0, 'gradient': 84.6}
+    cation   E -1196.55678301 Eh  <S2> 0.789  Newton False  stability []  wall {'scf': 381.8, 'stability': 0.0, 'gradient': 143.1}
+    triplet  E -1196.71314044 Eh  <S2> 2.081  Newton True  stability [False, True]  wall {'scf': 1574.4, 'stability': 5052.0, 'gradient': 197.0}
+    status ok   total 7563.1 s
+--- train train_048 g16: 22 atoms
+    singlet  E -952.16292626 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 104.0, 'stability': 0.0, 'gradient': 60.2}
+    cation   E -951.85901340 Eh  <S2> 0.795  Newton False  stability [True]  wall {'scf': 446.6, 'stability': 1398.5, 'gradient': 97.5}
+    triplet  E -952.07890276 Eh  <S2> 2.097  Newton False  stability [True]  wall {'scf': 347.0, 'stability': 1398.5, 'gradient': 100.8}
+    status ok   total 3953.2 s
+--- train train_091 g19: 28 atoms
+    singlet  E -649.96010302 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 146.2, 'stability': 0.0, 'gradient': 88.2}
+    cation   E -649.67908376 Eh  <S2> 0.779  Newton False  stability []  wall {'scf': 342.4, 'stability': 0.0, 'gradient': 145.3}
+    triplet  E -649.86371709 Eh  <S2> 2.035  Newton False  stability [True]  wall {'scf': 406.5, 'stability': 2135.4, 'gradient': 141.2}
+    status ok   total 3405.3 s
+--- train train_093 g16: 22 atoms
+    singlet  E -629.26213830 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 91.9, 'stability': 0.0, 'gradient': 55.4}
+    cation   E -628.95704188 Eh  <S2> 0.801  Newton False  stability []  wall {'scf': 286.3, 'stability': 0.0, 'gradient': 89.4}
+    triplet  E -629.16896264 Eh  <S2> 2.133  Newton False  stability [True]  wall {'scf': 297.0, 'stability': 1331.1, 'gradient': 90.6}
+    status ok   total 2241.7 s
+--- train train_079 g10: 23 atoms
+    singlet  E -831.96014668 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 106.6, 'stability': 0.0, 'gradient': 66.2}
+    cation   E -831.64494589 Eh  <S2> 0.837  Newton False  stability []  wall {'scf': 334.5, 'stability': 0.0, 'gradient': 110.8}
+    triplet  E -831.86519312 Eh  <S2> 2.063  Newton False  stability [True]  wall {'scf': 329.1, 'stability': 1705.7, 'gradient': 108.5}
+    status ok   total 2761.2 s
+--- train train_054 g9: 21 atoms
+    singlet  E -735.43972616 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 89.5, 'stability': 0.0, 'gradient': 52.2}
+    cation   E -735.13096011 Eh  <S2> 0.784  Newton False  stability []  wall {'scf': 324.2, 'stability': 0.0, 'gradient': 88.9}
+    triplet  E -735.29776472 Eh  <S2> 2.088  Newton True  stability [False, True]  wall {'scf': 819.1, 'stability': 2823.8, 'gradient': 124.1}
+    status ok   total 4321.9 s
+--- train train_045 g9: 35 atoms
+    singlet  E -778.88991116 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 229.0, 'stability': 0.0, 'gradient': 153.9}
+    cation   E -778.60397251 Eh  <S2> 0.788  Newton False  stability []  wall {'scf': 729.5, 'stability': 0.0, 'gradient': 254.3}
+    triplet  E -778.77519583 Eh  <S2> 2.098  Newton False  stability [True]  wall {'scf': 845.8, 'stability': 3704.1, 'gradient': 230.2}
+    status ok   total 6146.8 s
+--- train train_020 g12: 24 atoms
+    singlet  E -576.43441844 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 81.6, 'stability': 0.0, 'gradient': 51.5}
+    cation   E -576.13968112 Eh  <S2> 0.775  Newton False  stability []  wall {'scf': 282.5, 'stability': 0.0, 'gradient': 82.1}
+    triplet  E -576.29183900 Eh  <S2> 2.043  Newton True  stability [False, True]  wall {'scf': 1014.0, 'stability': 3174.4, 'gradient': 108.6}
+    status ok   total 4794.8 s
+--- train train_117 g10: 33 atoms
+    singlet  E -694.25058674 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 184.9, 'stability': 0.0, 'gradient': 103.7}
+    cation   E -693.96102481 Eh  <S2> 0.801  Newton False  stability [True]  wall {'scf': 511.4, 'stability': 2225.5, 'gradient': 174.4}
+    triplet  E -694.11999140 Eh  <S2> 2.074  Newton False  stability [True]  wall {'scf': 747.1, 'stability': 2276.9, 'gradient': 179.9}
+    status ok   total 6403.9 s
+--- train train_068 g10: 33 atoms
+    singlet  E -744.44497364 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 195.2, 'stability': 0.0, 'gradient': 116.0}
+    cation   E -744.17513207 Eh  <S2> 0.782  Newton False  stability []  wall {'scf': 537.5, 'stability': 0.0, 'gradient': 191.6}
+    triplet  E -744.30000869 Eh  <S2> 2.063  Newton False  stability [False, True]  wall {'scf': 834.0, 'stability': 7045.0, 'gradient': 284.0}
+    status ok   total 9203.2 s
+--- train train_084 g7: 31 atoms
+    singlet  E -1284.30768452 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 266.0, 'stability': 0.0, 'gradient': 169.5}
+    cation   E -1283.98259717 Eh  <S2> 0.793  Newton False  stability []  wall {'scf': 830.4, 'stability': 0.0, 'gradient': 294.6}
+    triplet  E -1284.17797522 Eh  <S2> 2.046  Newton False  stability [True]  wall {'scf': 854.3, 'stability': 4775.5, 'gradient': 313.4}
+    status ok   total 7503.7 s
+--- train train_070 g15: 32 atoms
+    singlet  E -748.24952347 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 203.0, 'stability': 0.0, 'gradient': 126.1}
+    cation   E -747.98399207 Eh  <S2> 0.807  Newton False  stability [True]  wall {'scf': 600.0, 'stability': 3898.8, 'gradient': 241.4}
+    triplet  E -748.15445458 Eh  <S2> 2.076  Newton False  stability [True]  wall {'scf': 795.7, 'stability': 3929.6, 'gradient': 238.2}
+    status ok   total 10032.9 s
+--- train train_000 g11: 34 atoms
+    singlet  E -857.66868309 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 301.7, 'stability': 0.0, 'gradient': 197.8}
+    cation   E -857.38136076 Eh  <S2> 0.786  Newton False  stability [True]  wall {'scf': 1237.4, 'stability': 4859.6, 'gradient': 324.1}
+    triplet  E -857.54256232 Eh  <S2> 2.059  Newton True  stability [True]  wall {'scf': 5707.8, 'stability': 5581.6, 'gradient': 453.8}
+    status ok   total 18663.8 s
+--- train train_036 g19: 28 atoms
+    singlet  E -947.46183746 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 196.7, 'stability': 0.0, 'gradient': 120.4}
+    cation   E -947.16730651 Eh  <S2> 0.787  Newton False  stability [True]  wall {'scf': 541.6, 'stability': 3001.2, 'gradient': 200.8}
+    triplet  E -947.34507311 Eh  <S2> 2.044  Newton False  stability [True]  wall {'scf': 689.3, 'stability': 3092.4, 'gradient': 197.7}
+    status ok   total 8040.1 s
+--- train train_083 g15: 22 atoms
+    singlet  E -571.31995905 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 85.6, 'stability': 0.0, 'gradient': 48.4}
+    cation   E -571.02275482 Eh  <S2> 0.836  Newton False  stability []  wall {'scf': 215.0, 'stability': 0.0, 'gradient': 77.1}
+    triplet  E -571.24320859 Eh  <S2> 2.085  Newton False  stability [True]  wall {'scf': 227.2, 'stability': 1117.5, 'gradient': 80.1}
+    status ok   total 1851.1 s
+--- train train_075 g16: 20 atoms
+    singlet  E -603.38998208 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 73.4, 'stability': 0.0, 'gradient': 43.3}
+    cation   E -603.05127591 Eh  <S2> 0.772  Newton False  stability []  wall {'scf': 259.2, 'stability': 0.0, 'gradient': 69.7}
+    triplet  E -603.28838684 Eh  <S2> 2.026  Newton False  stability [True]  wall {'scf': 277.2, 'stability': 1097.9, 'gradient': 71.3}
+    status ok   total 1892.1 s
+--- train train_116 g13: 37 atoms
+    singlet  E -804.95437264 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 262.4, 'stability': 0.0, 'gradient': 174.7}
+    cation   E -804.71643263 Eh  <S2> 0.804  Newton False  stability []  wall {'scf': 834.3, 'stability': 0.0, 'gradient': 291.9}
+    triplet  E -804.85051417 Eh  <S2> 2.070  Newton False  stability [True]  wall {'scf': 847.5, 'stability': 4294.4, 'gradient': 289.1}
+    status ok   total 6994.3 s
+--- train train_102 g12: 19 atoms
+    singlet  E -610.37305530 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 58.4, 'stability': 0.0, 'gradient': 35.8}
+    cation   E -610.04042832 Eh  <S2> 0.795  Newton False  stability []  wall {'scf': 220.5, 'stability': 0.0, 'gradient': 54.2}
+    triplet  E -610.23948421 Eh  <S2> 2.054  Newton False  stability [True]  wall {'scf': 342.2, 'stability': 761.9, 'gradient': 55.7}
+    status ok   total 1528.8 s
+--- train train_061 g16: 33 atoms
+    singlet  E -1017.19269182 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 191.4, 'stability': 0.0, 'gradient': 131.5}
+    cation   E -1016.91595834 Eh  <S2> 0.826  Newton False  stability [True]  wall {'scf': 567.5, 'stability': 3322.0, 'gradient': 213.2}
+    triplet  E -1017.10138243 Eh  <S2> 2.076  Newton False  stability [True]  wall {'scf': 608.9, 'stability': 2860.4, 'gradient': 214.5}
+    status ok   total 8109.4 s
+--- train train_065 g19: 33 atoms
+    singlet  E -1017.26133670 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 200.5, 'stability': 0.0, 'gradient': 125.0}
+    cation   E -1016.97246513 Eh  <S2> 0.796  Newton False  stability []  wall {'scf': 979.5, 'stability': 0.0, 'gradient': 211.3}
+    triplet  E -1017.14218089 Eh  <S2> 2.071  Newton False  stability [True]  wall {'scf': 844.3, 'stability': 2858.2, 'gradient': 211.8}
+    status ok   total 5430.7 s
+--- train train_114 g17: 30 atoms
+    singlet  E -784.11474243 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 188.5, 'stability': 0.0, 'gradient': 118.4}
+    cation   E -783.82067650 Eh  <S2> 0.807  Newton False  stability [True]  wall {'scf': 780.8, 'stability': 2898.5, 'gradient': 200.4}
+    triplet  E -784.00278530 Eh  <S2> 2.081  Newton True  stability [True]  wall {'scf': 3045.3, 'stability': 3001.9, 'gradient': 286.3}
+    status ok   total 10520.3 s
+--- train train_006 g19: 37 atoms
+    singlet  E -788.72669765 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 255.4, 'stability': 0.0, 'gradient': 179.3}
+    cation   E -788.47172632 Eh  <S2> 0.816  Newton False  stability []  wall {'scf': 790.5, 'stability': 0.0, 'gradient': 312.0}
+    triplet  E -788.62958480 Eh  <S2> 2.101  Newton False  stability [True]  wall {'scf': 931.8, 'stability': 5793.1, 'gradient': 315.1}
+    status ok   total 8577.3 s
+--- train train_033 g4: 31 atoms
+    singlet  E -764.31210678 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 186.3, 'stability': 0.0, 'gradient': 133.6}
+    cation   E -764.03714541 Eh  <S2> 0.796  Newton False  stability []  wall {'scf': 564.7, 'stability': 0.0, 'gradient': 225.7}
+    triplet  E -764.18053870 Eh  <S2> 2.092  Newton False  stability [True]  wall {'scf': 759.5, 'stability': 3391.8, 'gradient': 230.4}
+    status ok   total 5492.1 s
+--- train train_017 g4: 25 atoms
+    singlet  E -1184.83586514 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 177.1, 'stability': 0.0, 'gradient': 110.2}
+    cation   E -1184.47830237 Eh  <S2> 0.787  Newton False  stability []  wall {'scf': 594.3, 'stability': 0.0, 'gradient': 197.2}
+    triplet  E -1184.70345061 Eh  <S2> 2.043  Newton False  stability [True]  wall {'scf': 787.7, 'stability': 2951.7, 'gradient': 188.8}
+    status ok   total 5006.9 s
+--- train train_007 g18: 31 atoms
+    singlet  E -764.25301396 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 210.4, 'stability': 0.0, 'gradient': 130.3}
+    cation   E -763.95203531 Eh  <S2> 0.844  Newton False  stability []  wall {'scf': 548.2, 'stability': 0.0, 'gradient': 223.6}
+    triplet  E -764.17082012 Eh  <S2> 2.088  Newton False  stability [True]  wall {'scf': 712.5, 'stability': 3439.4, 'gradient': 219.4}
+    status ok   total 5483.9 s
+--- train train_140 g15: 21 atoms
+    singlet  E -695.54664002 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 98.5, 'stability': 0.0, 'gradient': 57.7}
+    cation   E -695.18664721 Eh  <S2> 0.794  Newton False  stability [True]  wall {'scf': 362.7, 'stability': 1515.1, 'gradient': 101.8}
+    triplet  E -695.42623556 Eh  <S2> 2.076  Newton False  stability [True]  wall {'scf': 519.2, 'stability': 1442.1, 'gradient': 93.0}
+    status ok   total 4190.3 s
+--- train train_026 g4: 30 atoms
+    singlet  E -1107.04804254 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 204.1, 'stability': 0.0, 'gradient': 132.4}
+    cation   E -1106.76957382 Eh  <S2> 0.805  Newton False  stability []  wall {'scf': 668.0, 'stability': 0.0, 'gradient': 222.6}
+    triplet  E -1106.93389734 Eh  <S2> 2.080  Newton False  stability [True]  wall {'scf': 841.3, 'stability': 3317.7, 'gradient': 234.9}
+    status ok   total 5621.2 s
+--- train train_076 g12: 30 atoms
+    singlet  E -726.17738417 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 176.6, 'stability': 0.0, 'gradient': 113.4}
+    cation   E -725.87300958 Eh  <S2> 0.806  Newton False  stability []  wall {'scf': 542.1, 'stability': 0.0, 'gradient': 182.3}
+    triplet  E -726.05419779 Eh  <S2> 2.082  Newton False  stability [True]  wall {'scf': 621.1, 'stability': 3542.2, 'gradient': 206.1}
+    status ok   total 5383.9 s
+--- train train_126 g13: 22 atoms
+    singlet  E -952.23445823 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 96.7, 'stability': 0.0, 'gradient': 63.7}
+    cation   E -951.92329872 Eh  <S2> 0.799  Newton False  stability []  wall {'scf': 372.8, 'stability': 0.0, 'gradient': 103.5}
+    triplet  E -952.09984520 Eh  <S2> 2.103  Newton False  stability [True]  wall {'scf': 377.6, 'stability': 1433.7, 'gradient': 102.3}
+    status ok   total 2550.4 s
+--- train train_088 g16: 31 atoms
+    singlet  E -1091.01059435 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 208.3, 'stability': 0.0, 'gradient': 147.6}
+    cation   E -1090.73487462 Eh  <S2> 0.789  Newton False  stability []  wall {'scf': 700.3, 'stability': 0.0, 'gradient': 250.6}
+    triplet  E -1090.90079901 Eh  <S2> 2.092  Newton False  stability [True]  wall {'scf': 769.7, 'stability': 3961.2, 'gradient': 246.5}
+    status ok   total 6284.1 s
+--- train train_039 g5: 22 atoms
+    singlet  E -616.46570454 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 79.9, 'stability': 0.0, 'gradient': 51.7}
+    cation   E -616.17939688 Eh  <S2> 0.788  Newton False  stability [True]  wall {'scf': 273.1, 'stability': 1114.6, 'gradient': 81.5}
+    triplet  E -616.33460544 Eh  <S2> 2.076  Newton True  stability [True]  wall {'scf': 1391.4, 'stability': 1113.9, 'gradient': 119.3}
+    status ok   total 4225.2 s
+--- train train_078 g15: 27 atoms
+    singlet  E -756.03367228 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 133.6, 'stability': 0.0, 'gradient': 83.9}
+    cation   E -755.78550440 Eh  <S2> 0.828  Newton False  stability [True]  wall {'scf': 317.1, 'stability': 2117.8, 'gradient': 137.1}
+    triplet  E -755.94925047 Eh  <S2> 2.032  Newton False  stability [True]  wall {'scf': 388.8, 'stability': 2278.0, 'gradient': 143.0}
+    status ok   total 5599.3 s
+--- train train_130 g7: 51 atoms
+    singlet  E -872.18600928 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 446.2, 'stability': 0.0, 'gradient': 383.8}
+    cation   E -871.93994186 Eh  <S2> 0.798  Newton False  stability [True]  wall {'scf': 1118.3, 'stability': 9027.6, 'gradient': 589.8}
+    triplet  E -872.05422555 Eh  <S2> 2.057  Newton False  stability [True]  wall {'scf': 1486.0, 'stability': 8265.4, 'gradient': 578.1}
+    status ok   total 21895.4 s
+--- train train_025 g10: 29 atoms
+    singlet  E -742.14790051 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 158.1, 'stability': 0.0, 'gradient': 99.3}
+    cation   E -741.85884827 Eh  <S2> 0.821  Newton False  stability []  wall {'scf': 456.0, 'stability': 0.0, 'gradient': 164.4}
+    triplet  E -742.03239023 Eh  <S2> 2.031  Newton False  stability [True]  wall {'scf': 671.0, 'stability': 2294.0, 'gradient': 167.6}
+    status ok   total 4010.4 s
+--- train train_041 g12: 24 atoms
+    singlet  E -815.97433098 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 108.0, 'stability': 0.0, 'gradient': 62.8}
+    cation   E -815.65521816 Eh  <S2> 0.791  Newton False  stability []  wall {'scf': 327.8, 'stability': 0.0, 'gradient': 104.5}
+    triplet  E -815.84569068 Eh  <S2> 2.055  Newton False  stability [True]  wall {'scf': 361.8, 'stability': 1492.3, 'gradient': 106.9}
+    status ok   total 2564.1 s
+--- train train_124 g7: 28 atoms
+    singlet  E -724.14933593 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 121.3, 'stability': 0.0, 'gradient': 80.8}
+    cation   E -723.83843839 Eh  <S2> 0.792  Newton False  stability []  wall {'scf': 359.0, 'stability': 0.0, 'gradient': 129.8}
+    triplet  E -724.02507899 Eh  <S2> 2.047  Newton False  stability [True]  wall {'scf': 440.8, 'stability': 1542.6, 'gradient': 135.5}
+    status ok   total 2809.7 s
+--- train train_072 g7: 28 atoms
+    singlet  E -649.95514717 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 136.7, 'stability': 0.0, 'gradient': 80.6}
+    cation   E -649.67356865 Eh  <S2> 0.804  Newton False  stability []  wall {'scf': 344.5, 'stability': 0.0, 'gradient': 133.1}
+    triplet  E -649.82223362 Eh  <S2> 2.042  Newton False  stability [True]  wall {'scf': 573.0, 'stability': 1874.9, 'gradient': 132.6}
+    status ok   total 3275.5 s
+--- train train_098 g10: 33 atoms
+    singlet  E -1231.20946660 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 252.4, 'stability': 0.0, 'gradient': 177.3}
+    cation   E -1230.93205524 Eh  <S2> 0.812  Newton False  stability [True]  wall {'scf': 666.3, 'stability': 5668.5, 'gradient': 296.1}
+    triplet  E -1231.08840408 Eh  <S2> 2.049  Newton False  stability [False, True]  wall {'scf': 1022.3, 'stability': 10563.0, 'gradient': 423.2}
+    status ok   total 19069.2 s
+--- train train_131 g15: 43 atoms
+    singlet  E -825.61779128 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 341.8, 'stability': 0.0, 'gradient': 229.7}
+    cation   E -825.30008375 Eh  <S2> 0.778  Newton False  stability []  wall {'scf': 1908.2, 'stability': 0.0, 'gradient': 397.3}
+    triplet  E -825.49581130 Eh  <S2> 2.058  Newton False  stability [False, True]  wall {'scf': 1744.5, 'stability': 13730.7, 'gradient': 561.4}
+    status ok   total 18913.6 s
+--- train train_127 g7: 41 atoms
+    singlet  E -878.53519623 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 351.9, 'stability': 0.0, 'gradient': 228.3}
+    cation   E -878.30190703 Eh  <S2> 0.779  Newton False  stability []  wall {'scf': 914.2, 'stability': 0.0, 'gradient': 391.4}
+    triplet  E -878.41119034 Eh  <S2> 2.029  Newton False  stability [True]  wall {'scf': 1392.7, 'stability': 5623.1, 'gradient': 377.0}
+    status ok   total 9278.8 s
+--- train train_005 g19: 39 atoms
+    singlet  E -1031.11363901 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 322.8, 'stability': 0.0, 'gradient': 269.7}
+    cation   E -1030.83237585 Eh  <S2> 0.790  Newton False  stability []  wall {'scf': 1137.7, 'stability': 0.0, 'gradient': 462.8}
+    triplet  E -1030.99081292 Eh  <S2> 2.035  Newton False  stability [True]  wall {'scf': 1278.6, 'stability': 7796.7, 'gradient': 460.1}
+    status ok   total 11728.4 s
+--- train train_056 g12: 49 atoms
+    singlet  E -925.13229975 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 485.6, 'stability': 0.0, 'gradient': 346.3}
+    cation   E -924.85330611 Eh  <S2> 0.778  Newton False  stability []  wall {'scf': 1898.8, 'stability': 0.0, 'gradient': 580.0}
+    triplet  E -924.98763848 Eh  <S2> 2.065  Newton True  stability [False, True]  wall {'scf': 3320.4, 'stability': 28659.3, 'gradient': 862.0}
+    status ok   total 36152.5 s
+--- train train_122 g4: 25 atoms
+    singlet  E -610.71070491 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 104.9, 'stability': 0.0, 'gradient': 63.8}
+    cation   E -610.41566460 Eh  <S2> 0.786  Newton False  stability [True]  wall {'scf': 323.1, 'stability': 1615.8, 'gradient': 105.3}
+    triplet  E -610.58261003 Eh  <S2> 2.061  Newton False  stability [True]  wall {'scf': 414.5, 'stability': 1655.8, 'gradient': 111.1}
+    status ok   total 4394.2 s
+--- train train_034 g13: 41 atoms
+    singlet  E -1321.99570113 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 399.8, 'stability': 0.0, 'gradient': 324.8}
+    cation   E -1321.72733571 Eh  <S2> 0.797  Newton False  stability []  wall {'scf': 1327.0, 'stability': 0.0, 'gradient': 576.8}
+    triplet  E -1321.87756905 Eh  <S2> 2.067  Newton False  stability [True]  wall {'scf': 1907.9, 'stability': 11172.3, 'gradient': 568.4}
+    status ok   total 16277.0 s
+--- train train_133 g13: 31 atoms
+    singlet  E -672.21518360 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 166.2, 'stability': 0.0, 'gradient': 101.6}
+    cation   E -671.96359778 Eh  <S2> 0.802  Newton False  stability []  wall {'scf': 417.4, 'stability': 0.0, 'gradient': 168.5}
+    triplet  E -672.08784366 Eh  <S2> 2.050  Newton True  stability [False, True]  wall {'scf': 1809.4, 'stability': 5780.9, 'gradient': 233.5}
+    status ok   total 8677.6 s
+--- train train_138 g11: 38 atoms
+    singlet  E -826.86127961 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 310.6, 'stability': 0.0, 'gradient': 205.3}
+    cation   E -826.58298212 Eh  <S2> 0.802  Newton False  stability []  wall {'scf': 839.5, 'stability': 0.0, 'gradient': 359.3}
+    triplet  E -826.74242362 Eh  <S2> 2.066  Newton False  stability [True]  wall {'scf': 1064.3, 'stability': 5892.2, 'gradient': 354.6}
+    status ok   total 9026.0 s
+--- train train_115 g13: 25 atoms
+    singlet  E -651.55187835 Eh  <S2> 0.000  Newton False  stability []  wall {'scf': 99.9, 'stability': 0.0, 'gradient': 63.7}
+    cation   E -651.26950982 Eh  <S2> 0.778  Newton False  stability []  wall {'scf': 333.7, 'stability': 0.0, 'gradient': 103.1}
+    triplet  E -651.42858215 Eh  <S2> 2.015  Newton False  stability [True]  wall {'scf': 408.5, 'stability': 1491.1, 'gradient': 102.1}
+    status ok   total 2602.2 s
