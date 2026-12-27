@@ -32,3 +32,4 @@ runs/**
 !runs/ft/*/log.jsonl
 !runs/ft/*/result.json
 !runs/ft/*/eval_*.json
+!runs/uma/*.json
